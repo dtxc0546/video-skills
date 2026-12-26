@@ -1,0 +1,48 @@
+{
+  "productName": "Wind Atlas",
+  "website": "wind.example",
+  "headline": "Plan with the wind.",
+  "theme": "paper",
+  "screens": [
+    {
+      "file": "tour/overview.png",
+      "width": 1800,
+      "height": 1180,
+      "light": 0.8881727477756687,
+      "rank": 0,
+      "focus": [
+        0.12,
+        0.32
+      ],
+      "caption": "Check the local forecast"
+    },
+    {
+      "file": "tour/route.png",
+      "width": 860,
+      "height": 1650,
+      "light": 0.602989691104616,
+      "rank": 1,
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "caption": "Trace the ridge route"
+    },
+    {
+      "file": "tour/forecast.png",
+      "width": 2200,
+      "height": 930,
+      "light": 0.9162317331231492,
+      "rank": 2,
+      "focus": [
+        0.35714285714285715,
+        0.7
+      ],
+      "caption": "Compare hourly wind speeds"
+    }
+  ],
+  "audio": {
+    "enabled": true,
+    "volume": 0.5
+  }
+}

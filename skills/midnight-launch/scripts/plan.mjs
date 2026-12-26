@@ -1,0 +1,22 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {basename} from 'node:path';
+import {inspect,copy} from './images.mjs';
+const b=JSON.parse(readFileSync(process.argv[2]||'brief.json','utf8'));
+if(!Array.isArray(b.screens)||b.screens.length!==3||new Set(b.screens.map(s=>s.file)).size!==3)throw Error('Choose three distinct screenshots.');
+const screens=b.screens.map((s,i)=>{
+ const {width,height,light,x,y}=inspect(s.file);
+ const topic=copy(s.topic??basename(s.file).replace(/\.[^.]+$/,'').replace(/[-_]+/g,' '),36);
+ const hint=topic+' '+s.file;
+ const rank=/overview|home|dashboard/i.test(hint)?0:/report|result|forecast|hourly|analytics|summary|export/i.test(hint)?2:1;
+ const action=/hourly|compare|prices/i.test(topic)?'Compare':/route|path/i.test(topic)?'Trace':/forecast|status|report/i.test(topic)?'Check':'Explore';
+ const focus=s.focus??[x,y];
+ if(!Array.isArray(focus)||focus.length!==2||!focus.every(v=>Number.isFinite(v)&&v>=0&&v<=1))throw Error('Use [x,y] fractions.');
+ return {file:s.file,width,height,light,rank,focus,caption:copy(s.caption??action+' '+topic,48)};
+});
+if(!b.keepOrder)screens.sort((a,b)=>a.rank-b.rank||Math.abs(a.width/a.height-1.6)-Math.abs(b.width/b.height-1.6));
+const productName=copy(b.productName,32),website=copy(b.website,48);
+const theme=b.theme??(screens.filter(s=>s.light>.6).length>=2?'paper':'night');
+if(!['paper','night'].includes(theme))throw Error('Choose paper or night');
+const plan={productName,website,headline:copy(b.headline??'Meet '+productName+'.',48),theme,screens,audio:b.audio??{enabled:true,volume:.5}};
+writeFileSync('tour.json',JSON.stringify(plan,null,2)+'\n');
+console.log(screens.map(s=>s.caption+'  /  '+s.file).join('\n'));

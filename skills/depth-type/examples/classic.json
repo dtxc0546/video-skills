@@ -1,0 +1,33 @@
+{
+  "media": "runner",
+  "ratio": "4:3",
+  "palette": "ivory",
+  "words": [
+    "FOCUS",
+    "BALANCE",
+    "STRENGTH",
+    "GO",
+    "MOMENTUM",
+    "ENERGY",
+    "FINISH"
+  ],
+  "captions": [
+    "Find your stance.",
+    "Hold your focus.",
+    "Push off.",
+    "Set the pace.",
+    "Stay in form.",
+    "Pass the line.",
+    "Run your race."
+  ],
+  "brand": "STRIDE",
+  "caption": "SPRINT SERIES",
+  "cropX": 0.5,
+  "cropY": 0.31,
+  "typeY": 0.12,
+  "audio": {
+    "enabled": true,
+    "volume": 0.4
+  },
+  "outline": true
+}

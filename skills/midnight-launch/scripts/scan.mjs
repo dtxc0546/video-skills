@@ -1,0 +1,14 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+import {inspect} from './images.mjs';
+const {images}=JSON.parse(readFileSync('sources.json','utf8'));
+if(!Array.isArray(images)||images.length!==3||new Set(images).size!==3)throw Error('Use three separate PNG or JPEG files.');
+const screens=images.map(file=>({file,...inspect(file),digest:createHash('sha256').update(readFileSync('public/'+file)).digest('hex')}));
+if(new Set(screens.map(s=>s.digest)).size!==3)throw Error('Two images contain identical bytes.');
+if(process.platform!=='darwin')throw Error('Local scanning requires macOS Vision and Swift. Use the visual review workflow in README.md on other systems.');
+const result=JSON.parse(execFileSync('swift',['scripts/read.swift',...images.map(f=>'public/'+f)],{timeout:120000,encoding:'utf8'}));
+const evidence=screens.map((s,i)=>({...s,lines:result[i]}));
+mkdirSync('out',{recursive:true});
+writeFileSync('out/evidence.json',JSON.stringify(evidence,null,2));
+for(const s of evidence)console.log(s.file+'  '+s.lines.length+' lines');

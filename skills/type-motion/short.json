@@ -1,0 +1,18 @@
+{
+  "productName": "Lumora",
+  "website": "lumora.example",
+  "lines": [
+    "Build faster.",
+    "Think bigger.",
+    "Ship today."
+  ],
+  "colors": {
+    "background": "#F6F4EF",
+    "foreground": "#111111",
+    "accent": "#FF4D20"
+  },
+  "audio": {
+    "enabled": true,
+    "volume": 0.55
+  }
+}

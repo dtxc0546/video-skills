@@ -1,0 +1,29 @@
+Video Skills Free Commercial Use License 1.0
+Licensor: dtxc0546
+Source: https://github.com/dtxc0546/video-skills
+
+For the original project code, documentation and demo materials that the
+licensor controls, you receive a worldwide, non-exclusive, royalty-free
+license to download, install, run and privately modify the Skills. You
+may use them for personal and commercial projects, including client work.
+
+You may publish, sell and deliver finished rendered videos, including
+videos with bundled demo elements incorporated into the composition.
+No project credit, royalty or watermark is required by this license.
+Keep this license and third-party notices with your working copies.
+
+You may fork the repository on GitHub using GitHub's built-in features.
+Other distribution of the Skills or modified templates, resale, standalone
+redistribution of demo assets and offering the Skills as a hosted generation
+service require separate written permission. Client delivery under this
+license covers rendered videos. For editable projects, direct the client
+to the official repository to obtain their own copy.
+
+These restrictions apply only to rights controlled by the licensor.
+Your inputs remain yours. Obtain permission for any music, footage, marks
+or personal data you use. Third-party licenses continue to govern their
+respective components and may impose separate fees or obligations.
+Nothing here limits rights under those licenses or applicable law.
+No ownership or exclusivity in AI-generated elements is promised.
+The project is supplied as available without warranty or support promises
+to the extent permitted by applicable law.

@@ -1,0 +1,24 @@
+import {direct} from './direct.mjs';
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const source=JSON.parse(readFileSync('sources.json'));
+const refs=JSON.parse(readFileSync('direction.json'));
+const evidence=JSON.parse(readFileSync('out/evidence.json'));
+const result=direct(source,refs,evidence);
+assert.equal(result.screens[2].target,'12:00');
+assert.ok(result.screens[2].focus[0]<.28);
+const fail=(f,re)=>{
+ const r=structuredClone(refs),e=structuredClone(evidence);
+ f(r,e);
+ assert.throws(()=>direct(source,r,e),re);
+};
+fail(r=>delete r.shots[2].near,/Ambiguous/);
+fail(r=>r.shots[2].target='9:59',/Missing/);
+fail(r=>r.shots[0].context=['unseen label'],/Missing/);
+fail(r=>r.shots[0].caption='Move 20% faster',/numeric/);
+fail(r=>r.shots[1]=r.shots[0],/distinct/);
+fail((r,e)=>e[0].digest='changed',/changed/);
+fail((r,e)=>e[0].lines.find(l=>l.text==='6.8 km').confidence=.1,/Missing/);
+fail((r,e)=>e[0].lines.find(l=>l.text==='6.8 km').box=[1,.4,.2,.1],/Invalid/);
+fail(r=>r.headline='Get 50% more',/numeric/);
+console.log('Passed 10 evidence tests on the original demo scan.');

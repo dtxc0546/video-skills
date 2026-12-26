@@ -1,0 +1,73 @@
+{
+  "reviewKey": "aad4f66e9ff05fae883dc6071573915eb2712ab3299d515a743b881e8a337716",
+  "productName": "Wind Atlas",
+  "website": "wind.example",
+  "headline": "Read the wind.",
+  "theme": "night",
+  "screens": [
+    {
+      "file": "tour/overview.png",
+      "width": 1800,
+      "height": 1180,
+      "light": 0.8881727477756687,
+      "rank": 0,
+      "focus": [
+        0.11640801300345043,
+        0.33592891626479787
+      ],
+      "caption": "Check the wind at East Ridge.",
+      "target": "18 km/h",
+      "box": [
+        0.0526969695396375,
+        0.29801739448248854,
+        0.12742208692762585,
+        0.07582304356461866
+      ],
+      "digest": "10cdc8c20120d8a5b5df203337d082eb958f258bf154c7a021e546d9aab73801"
+    },
+    {
+      "file": "tour/route.png",
+      "width": 860,
+      "height": 1650,
+      "light": 0.602989691104616,
+      "rank": 1,
+      "focus": [
+        0.8467966570524182,
+        0.6853320998263617
+      ],
+      "caption": "Trace the route to the summit.",
+      "target": "6.8 km",
+      "box": [
+        0.7660167164694331,
+        0.6700581392504487,
+        0.1615598811659702,
+        0.03054792115182592
+      ],
+      "digest": "4adc6d03f8e829545426d5df047cfcd6e55c4e49959a69a4faefeed97a684c7f"
+    },
+    {
+      "file": "tour/forecast.png",
+      "width": 2200,
+      "height": 889,
+      "light": 0.9145908243113193,
+      "rank": 2,
+      "focus": [
+        0.21802325574127907,
+        0.8853046594285146
+      ],
+      "caption": "Find the lightest wind on the west slope.",
+      "target": "12:00",
+      "box": [
+        0.1904069768328096,
+        0.860215054761451,
+        0.05523255781693892,
+        0.050179209334127006
+      ],
+      "digest": "5a6aa80e2e45dc6d145402da9ce2e653b6239437e448f800ea92e24989ccedcb"
+    }
+  ],
+  "audio": {
+    "enabled": true,
+    "volume": 0.5
+  }
+}

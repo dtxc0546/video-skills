@@ -1,0 +1,40 @@
+{
+  "name": "midnight-launch",
+  "private": true,
+  "version": "0.4.0-rc.1",
+  "dependencies": {
+    "@fontsource/inter-tight": "5.3.1",
+    "@remotion/cli": "4.0.551",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "jpeg-js": "0.4.4",
+    "pngjs": "7.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "typescript": "5.9.3",
+    "zod": "4.6.7"
+  },
+  "scripts": {
+    "check": "tsc",
+    "studio": "remotion studio src/index.tsx",
+    "cover": "remotion still src/index.tsx MidnightLaunch30 out/cover.png --frame=63",
+    "preview": "remotion render src/index.tsx MidnightLaunch30 out/preview.mp4 --scale=0.3333333333333333 --concurrency=2 --image-format=png",
+    "render": "remotion render src/index.tsx MidnightLaunch30 out/midnight-launch-30.mp4 --crf=16 --concurrency=2 --image-format=png",
+    "short": "remotion render src/index.tsx MidnightLaunch out/short.mp4 --crf=16 --concurrency=2 --image-format=png",
+    "plan": "node scripts/plan.mjs",
+    "tour": "remotion render src/index.tsx Tour30 out/tour.mp4 --crf=16 --concurrency=2 --image-format=png",
+    "tour-preview": "remotion render src/index.tsx Tour30 out/tour-preview.mp4 --scale=0.5 --concurrency=2 --image-format=png",
+    "test": "node scripts/test-plan.mjs",
+    "posttour": "node scripts/verify.mjs out/tour.mp4 900",
+    "verify-tour": "node scripts/verify.mjs out/tour.mp4 900",
+    "scan": "node scripts/scan.mjs",
+    "direct": "node scripts/direct.mjs",
+    "story": "remotion render src/index.tsx Story30 out/story.mp4 --concurrency=2 --crf=16 --image-format=png",
+    "poststory": "node scripts/verify.mjs out/story.mp4 900",
+    "postdirect": "node scripts/review.mjs",
+    "prestory": "node scripts/review.mjs",
+    "postrender": "node scripts/verify.mjs out/midnight-launch-30.mp4 900",
+    "postshort": "node scripts/verify.mjs out/short.mp4 450"
+  }
+}

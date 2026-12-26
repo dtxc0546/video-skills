@@ -1,0 +1,16 @@
+{
+  "productName": "Sidera",
+  "website": "sidera.example",
+  "headline": "Chase the eclipse.",
+  "screenshot": "demo/atlas.png",
+  "focusPoint": {
+    "x": 0.595,
+    "y": 0.486
+  },
+  "feature": "Totality at 18:37",
+  "accent": "#FFB37A",
+  "audio": {
+    "enabled": true,
+    "volume": 0.62
+  }
+}

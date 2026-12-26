@@ -1,0 +1,9 @@
+{
+  "headline": "Read the wind.",
+  "theme":"night",
+  "shots":[
+    {"file":"tour/overview.png","caption":"Check the wind at East Ridge.","target":"18 km/h","context":["LOCAL FORECAST","East Ridge"]},
+    {"file":"tour/route.png","caption":"Trace the route to the summit.","target":"6.8 km","context":["Distance","Meadow","Summit"]},
+    {"file":"tour/forecast.png","caption":"Find the lightest wind on the west slope.","target":"12:00","context":["Lightest wind","WEST SLOPE"],"near":"Lightest wind"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "productName": "Pace",
+  "website": "pace.example",
+  "headline": "Every mile matters.",
+  "accent": "#DAF880",
+  "hero": {
+    "x": 0.26,
+    "y": 0.45
+  },
+  "audio": {
+    "enabled": true,
+    "volume": 0.55
+  },
+  "stops": [
+    {
+      "x": 0.38,
+      "y": 0.28,
+      "feature": "Follow the route of your morning run"
+    },
+    {
+      "x": 0.26,
+      "y": 0.45,
+      "feature": "Cover 8.42 km before breakfast"
+    },
+    {
+      "x": 0.43,
+      "y": 0.66,
+      "feature": "Compare your last seven days of training"
+    }
+  ],
+  "screenshot": "phone.png"
+}

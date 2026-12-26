@@ -1,0 +1,10 @@
+{
+ "productName":"Sidera","website":"sidera.example","headline":"Chase the eclipse.",
+ "screenshot":"demo/atlas.png","hero":{"x":0.595,"y":0.486},
+ "stops":[
+  {"x":0.083,"y":0.47,"feature":"Choose a celestial event"},
+  {"x":0.604,"y":0.954,"feature":"Scrub through the timeline"},
+  {"x":0.595,"y":0.486,"feature":"Totality at 18:37"}
+ ],
+ "accent":"#FFB37A","audio":{"enabled":true,"volume":0.58}
+}

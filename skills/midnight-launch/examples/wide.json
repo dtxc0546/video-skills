@@ -1,0 +1,32 @@
+{
+  "productName": "Meridian Operations",
+  "website": "meridian.example",
+  "headline": "See every handoff across your entire team.",
+  "accent": "#1A2761",
+  "hero": {
+    "x": 0.44,
+    "y": 0.5
+  },
+  "audio": {
+    "enabled": true,
+    "volume": 0.55
+  },
+  "stops": [
+    {
+      "x": 0.07,
+      "y": 0.53,
+      "feature": "Review the source before starting the build"
+    },
+    {
+      "x": 0.44,
+      "y": 0.5,
+      "feature": "Check every test before packaging"
+    },
+    {
+      "x": 0.94,
+      "y": 0.5,
+      "feature": "Confirm the final build is ready to publish"
+    }
+  ],
+  "screenshot": "wide.png"
+}

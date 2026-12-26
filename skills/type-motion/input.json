@@ -1,0 +1,6 @@
+{
+ "productName":"Lumora","website":"lumora.example",
+ "lines":["Start small","Draw it out","Build together","Test early","Refine the details","Ship today"],
+ "colors":{"background":"#F5F1E9","foreground":"#151516","accent":"#FF522B"},
+ "audio":{"enabled":true,"volume":0.52}
+}

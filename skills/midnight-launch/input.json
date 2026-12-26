@@ -1,0 +1,32 @@
+{
+  "productName": "Wind Atlas",
+  "website": "wind.example",
+  "headline": "Where will the wind take you?",
+  "accent": "#103C48",
+  "hero": {
+    "x": 0.64,
+    "y": 0.4
+  },
+  "audio": {
+    "enabled": true,
+    "volume": 0.55
+  },
+  "stops": [
+    {
+      "x": 0.12,
+      "y": 0.32,
+      "feature": "Check the wind speed before you head out"
+    },
+    {
+      "x": 0.64,
+      "y": 0.4,
+      "feature": "Trace the route around the eastern ridge"
+    },
+    {
+      "x": 0.48,
+      "y": 0.885,
+      "feature": "Find the calmest hour to set out"
+    }
+  ],
+  "screenshot": "light.png"
+}
