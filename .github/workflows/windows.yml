@@ -1,0 +1,29 @@
+name: Windows export acceptance
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-2022
+    timeout-minutes: 35
+    env:
+      npm_config_maxsockets: '6'
+      npm_config_fetch_retries: '4'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Record environment
+        run: |
+          node -p "process.platform + ' ' + process.arch + ' ' + process.version"
+          npm --version
+      - name: Install and render six exports
+        id: render
+        run: node tests/smoke.mjs --full
+      - name: Test both wipes
+        run: node tests/wipes.mjs "${{ steps.render.outputs.folder }}/type-motion" "${{ steps.render.outputs.folder }}/type-motion/out/short.mp4"
+      - name: Test local playback in Edge
+        run: node tests/playback.mjs "${{ steps.render.outputs.folder }}"
